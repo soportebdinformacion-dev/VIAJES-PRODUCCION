@@ -852,7 +852,7 @@ async function guardar(ev){
     const quien = `<p><b>${esc(item.datos.nombre)}</b> · DNI ${esc(item.datos.dni)}</p>`;
     const rutas = `<p>${esc(item.datos.area)} · Salida: <b>${esc(item.datos.rutaSalida)}</b> · Retorno: <b>${esc(item.datos.rutaRetorno)}</b></p>`;
     if (f.estado === 'Sincronizado')
-      mostrar('ok','Registro guardado y sincronizado', quien + rutas + `<p>${fechaLima(new Date(item.creadoEn).getTime())} · Ya figura en Google Sheets.</p>`);
+      mostrar('ok','Registro guardado y sincronizado', quien + rutas + `<p>${fechaLima(new Date(item.creadoEn).getTime())} · Ya estas registrado en la lista de viajes.</p>`);
     else if (f.estado === 'Error')
       mostrar('err','Error al registrar', quien + `<p>${esc(f.error)}</p><p>Puede corregirlo o reintentar desde “Envíos por sincronizar”.</p>`);
     else
